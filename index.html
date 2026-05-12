@@ -40,14 +40,14 @@
   .summary {
     margin-top: 14px;
     padding: 10px 14px;
-    background: rgba(29, 158, 117, 0.12);
+    background: rgba(226, 75, 74, 0.12);
     border-radius: 8px;
-    border-left: 3px solid #1D9E75;
+    border-left: 3px solid #E24B4A;
   }
 
   .summary-label {
     font-size: 11px;
-    color: #9FE1CB;
+    color: #f09595;
     margin-bottom: 3px;
   }
 
@@ -59,7 +59,7 @@
 
   .summary-sub {
     font-size: 10px;
-    color: #7a9e94;
+    color: #aaaaaa;
     margin-top: 3px;
   }
 
@@ -128,23 +128,23 @@
 
   <div class="legend">
     <div class="legend-item">
-      <span class="legend-swatch" style="background:#1D9E75;"></span>
+      <span class="legend-swatch" style="background:#E24B4A;"></span>
       <span>Imprudencia conductor <span class="legend-pct">69,1%</span></span>
     </div>
     <div class="legend-item">
-      <span class="legend-swatch" style="background:#5DCAA5;"></span>
+      <span class="legend-swatch" style="background:#378ADD;"></span>
       <span>Desobediencia señales <span class="legend-pct">9,0%</span></span>
     </div>
     <div class="legend-item">
-      <span class="legend-swatch" style="background:#9FE1CB;"></span>
+      <span class="legend-swatch" style="background:#EF9F27;"></span>
       <span>Alcohol en conductor <span class="legend-pct">8,7%</span></span>
     </div>
     <div class="legend-item">
-      <span class="legend-swatch" style="background:#c8e8df; border: 1px solid #5DCAA5;"></span>
+      <span class="legend-swatch" style="background:#1D9E75;"></span>
       <span>Velocidad imprudente <span class="legend-pct">6,0%</span></span>
     </div>
     <div class="legend-item">
-      <span class="legend-swatch" style="background:#d4a017;"></span>
+      <span class="legend-swatch" style="background:#D4537E;"></span>
       <span>Drogas y/o fatiga <span class="legend-pct">1,0%</span></span>
     </div>
     <div class="legend-divider"></div>
@@ -173,8 +173,8 @@
       ],
       datasets: [{
         data: [69.1, 9.0, 8.7, 6.0, 1.0, 6.2],
-        backgroundColor: ['#1D9E75','#5DCAA5','#9FE1CB','#c8e8df','#d4a017','#444444'],
-        borderColor: ['#0F6E56','#1D9E75','#5DCAA5','#5DCAA5','#a07810','#333333'],
+        backgroundColor: ['#E24B4A','#378ADD','#EF9F27','#1D9E75','#D4537E','#444444'],
+        borderColor:     ['#A32D2D','#185FA5','#BA7517','#0F6E56','#993556','#333333'],
         borderWidth: 1.5
       }]
     },
@@ -206,10 +206,10 @@
         ctx.save();
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillStyle = '#1D9E75';
+        ctx.fillStyle = '#E24B4A';
         ctx.font = '700 24px Arial';
         ctx.fillText('75.653', cx, cy - 13);
-        ctx.fillStyle = '#7a9e94';
+        ctx.fillStyle = '#aaaaaa';
         ctx.font = '11px Arial';
         ctx.fillText('siniestros 2024', cx, cy + 11);
         ctx.restore();
